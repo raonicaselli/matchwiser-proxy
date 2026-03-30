@@ -8,7 +8,7 @@ The proxy sits between your widget and your LLM provider. It holds your API key,
 
 ## Deploy on Railway
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template?template=https://github.com/raonicaselli/matchwiser-proxy)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/ravishing-motivation)
 
 1. Click the button above
 2. Set the required environment variables (see below)
