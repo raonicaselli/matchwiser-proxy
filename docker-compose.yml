@@ -1,0 +1,8 @@
+services:
+  proxy:
+    image: ghcr.io/raonicaselli/matchwiser-proxy:latest
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env
+    restart: on-failure
